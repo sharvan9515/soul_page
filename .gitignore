@@ -1,0 +1,14 @@
+# Environment
+.env
+venv/
+
+# IDE
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Vector store
+vectorstore/
